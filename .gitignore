@@ -1,0 +1,13 @@
+# 绝不允许上传真实环境变量与密钥
+.env
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE 配置与系统垃圾文件
+.idea/
+.vscode/
+.DS_Store

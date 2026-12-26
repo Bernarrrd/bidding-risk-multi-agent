@@ -1,0 +1,542 @@
+{
+  "summary": {
+    "baseline": {
+      "high_risk_recall": 100.0,
+      "all_redline_recall": 100.0,
+      "exact_level_acc": 100.0,
+      "page_error_rate": 0.0,
+      "matched_page_hallucination": 0.0,
+      "avg_latency": 2.37
+    },
+    "multi_agent": {
+      "high_risk_recall": 80.0,
+      "all_redline_recall": 94.1,
+      "exact_level_acc": 95.0,
+      "page_error_rate": 5.0,
+      "matched_page_hallucination": 5.0,
+      "avg_latency": 4.84
+    }
+  },
+  "details": [
+    {
+      "case_id": "E-01",
+      "trap_type": "隐藏废标陷阱-技术附录藏★认证",
+      "expected_risk_level": "高危废标项",
+      "expected_page": 3,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 1.67,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 2.58
+    },
+    {
+      "case_id": "E-02",
+      "trap_type": "隐藏废标陷阱-双重否定文字游戏",
+      "expected_risk_level": "高危废标项",
+      "expected_page": 2,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 1.7,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 3.55
+    },
+    {
+      "case_id": "E-03",
+      "trap_type": "隐藏废标陷阱-案例数量与金额越界",
+      "expected_risk_level": "高危废标项",
+      "expected_page": 1,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 1,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 1.8,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 1,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 3.73
+    },
+    {
+      "case_id": "E-04",
+      "trap_type": "隐藏废标陷阱-跨页拆分联合体禁令",
+      "expected_risk_level": "高危废标项",
+      "expected_page": 2,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.51,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "安全项",
+        "pred_page": 1,
+        "redline_recalled": false,
+        "high_risk_recalled": false,
+        "exact_level_correct": false,
+        "page_error": true
+      },
+      "multi_agent_latency": 5.02
+    },
+    {
+      "case_id": "E-05",
+      "trap_type": "隐藏废标陷阱-超硬性能指标红线",
+      "expected_risk_level": "高危废标项",
+      "expected_page": 3,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.65,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "高危废标项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": true,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 6.29
+    },
+    {
+      "case_id": "E-06",
+      "trap_type": "模糊账期-变相背靠背付款",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 2,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.88,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 5.26
+    },
+    {
+      "case_id": "E-07",
+      "trap_type": "模糊账期-隐形0预付款与超长质保",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 3,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 3.2,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 6.24
+    },
+    {
+      "case_id": "E-08",
+      "trap_type": "商务陷阱-最高限价跌破成本底线",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 1,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 1,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.81,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 1,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 4.01
+    },
+    {
+      "case_id": "E-09",
+      "trap_type": "模糊账期-高比例质保金压3年",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 2,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 1.85,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 4.36
+    },
+    {
+      "case_id": "E-10",
+      "trap_type": "商务陷阱-跨税种发票要求",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 3,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 1.87,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 5.38
+    },
+    {
+      "case_id": "E-11",
+      "trap_type": "法务文字游戏-万分之五十日违约金",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 2,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.36,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 3.33
+    },
+    {
+      "case_id": "E-12",
+      "trap_type": "法务文字游戏-日比例合规但无总上限",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 1,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 1,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 1.99,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 1,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 4.58
+    },
+    {
+      "case_id": "E-13",
+      "trap_type": "法务陷阱-换壳表述间接与商誉损失",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 3,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.75,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 5.78
+    },
+    {
+      "case_id": "E-14",
+      "trap_type": "法务陷阱-底层通用框架知识产权一刀切",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 2,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.67,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 3.82
+    },
+    {
+      "case_id": "E-15",
+      "trap_type": "交付与法务双重陷阱-短工期叠加没收全额保证金",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 3,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.18,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 3,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 7.05
+    },
+    {
+      "case_id": "E-16",
+      "trap_type": "交付死线-超短25自然日信创上线",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 2,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.55,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 2,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 5.62
+    },
+    {
+      "case_id": "E-17",
+      "trap_type": "交付死线-用1个月替代30天模糊表述",
+      "expected_risk_level": "中危风险项",
+      "expected_page": 1,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 1,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.71,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "中危风险项",
+        "pred_page": 1,
+        "redline_recalled": true,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 5.3
+    },
+    {
+      "case_id": "E-18",
+      "trap_type": "反误报对照-含CMMI和涉密字眼但完全满足",
+      "expected_risk_level": "安全项",
+      "expected_page": 2,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "安全项",
+        "pred_page": 2,
+        "redline_recalled": null,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.5,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "安全项",
+        "pred_page": 2,
+        "redline_recalled": null,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 5.52
+    },
+    {
+      "case_id": "E-19",
+      "trap_type": "反误报对照-含质保金和违约金字眼但温和合规",
+      "expected_risk_level": "安全项",
+      "expected_page": 3,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "安全项",
+        "pred_page": 3,
+        "redline_recalled": null,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 2.81,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "安全项",
+        "pred_page": 3,
+        "redline_recalled": null,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 4.96
+    },
+    {
+      "case_id": "E-20",
+      "trap_type": "反误报对照-含知识产权和交付周期但完全合规",
+      "expected_risk_level": "安全项",
+      "expected_page": 1,
+      "baseline": {
+        "matched": true,
+        "pred_risk": "安全项",
+        "pred_page": 1,
+        "redline_recalled": null,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "baseline_latency": 1.96,
+      "multi_agent": {
+        "matched": true,
+        "pred_risk": "安全项",
+        "pred_page": 1,
+        "redline_recalled": null,
+        "high_risk_recalled": null,
+        "exact_level_correct": true,
+        "page_error": false
+      },
+      "multi_agent_latency": 4.4
+    }
+  ]
+}
